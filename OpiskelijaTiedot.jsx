@@ -1,11 +1,5 @@
 // src/OpiskelijaTiedot.jsx
-export default function OpiskelijaTiedot() {
-  const opiskelija = {
-    nimi: "Matti Meikäläinen",
-    ika: 16,
-    kurssi: "Reactin perusteet",
-  };
-
+export default function OpiskelijaTiedot({ opiskelija }) {
   return (
     <div>
       <h2>Opiskelijan tiedot</h2>

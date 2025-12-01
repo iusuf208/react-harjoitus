@@ -1,15 +1,16 @@
-import * as React from "react";
-import Tervehdys from "./Tervehdys";
-import OpiskelijaTiedot from "./OpiskelijaTiedot";
+import Kayttajakortti from "./Kayttajakortti";
+import Counter from "./Counter";
 
-function App() {
+export default function App() {
+  const tiedot = ["React", "JavaScript", "CSS"];
+
   return (
     <div>
-      <Tervehdys nimi="Abdul-Malik" />
-      <OpiskelijaTiedot />
+      <h1>Käyttäjäkortti</h1>
+      <Kayttajakortti nimi="Ville" lista={tiedot} />
+
+      <h1>Counter-tehtävä</h1>
+      <Counter />
     </div>
   );
 }
-
-export default App;
-
